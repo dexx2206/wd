@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>POST Method Form</title>
+
+    <style>
+        body{
+            font-family: Arial;
+            text-align: center;
+            background-color: #f0f0f0;
+            margin-top: 100px;
+        }
+
+        .box{
+            background: white;
+            width: 350px;
+            margin: auto;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        input, textarea{
+            width: 90%;
+            padding: 10px;
+            margin: 10px 0;
+        }
+
+        button{
+            padding: 10px 20px;
+            background: blue;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box">
+
+    <h2>Contact Form</h2>
+
+    <form method="POST">
+
+        <input type="text" name="name" placeholder="Enter Name" required>
+
+        <input type="email" name="email" placeholder="Enter Email" required>
+
+        <textarea name="message" placeholder="Enter Message" required></textarea>
+
+        <button type="submit">Submit</button>
+
+    </form>
+
+    <?php
+
+    if($_SERVER["REQUEST_METHOD"]=="POST")
+    {
+        $name = $_POST['name'];
+        $email = $_POST['email'];
+        $message = $_POST['message'];
+
+        echo "<h3>Entered Details</h3>";
+        echo "Name: ".$name."<br>";
+        echo "Email: ".$email."<br>";
+        echo "Message: ".$message;
+    }
+
+    ?>
+
+</div>
+
+</body>
+</html>
