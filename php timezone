@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Welcome</title>
+
+    <style>
+        body{
+            font-family: Arial;
+            text-align: center;
+            background-color: #f0f0f0;
+            margin-top: 100px;
+        }
+
+        .box{
+            background: white;
+            width: 350px;
+            margin: auto;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        h1{
+            color: blue;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box">
+
+    <h1>Welcome</h1>
+
+    <?php
+        date_default_timezone_set("Asia/Kolkata");
+
+        echo "<p>Date & Time: " . date("d-m-Y h:i:s A") . "</p>";
+
+        echo "<p>Time Zone: " . date_default_timezone_get() . "</p>";
+    ?>
+
+</div>
+
+</body>
+</html>
